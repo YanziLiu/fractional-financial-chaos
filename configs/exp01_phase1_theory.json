@@ -1,0 +1,45 @@
+{
+  "experiment_id": "EXP-P1-01",
+  "phase": "Phase 1 — Control Theory Re-derivation, Symbolic Proofs & Numerical Cross-Verification",
+  "seed": 202601,
+  "solver_benchmark": {
+    "alpha": 0.85,
+    "lam": 1.2,
+    "t_final": 4.0,
+    "dts": [0.04, 0.02, 0.01, 0.005]
+  },
+  "counterexample_v0_blowup": {
+    "a": 9.5,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.9,
+    "e0": [0.05, -0.04, 0.03],
+    "dt": 0.01,
+    "t_final": 20.0
+  },
+  "v1_cross_verification": {
+    "a": 0.9,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.95,
+    "x0": [0.2, 1.5, -0.3],
+    "y0": [-1.0, 2.8, 0.9],
+    "t_final": 12.0,
+    "dts": [0.01, 0.005, 0.0025],
+    "step_refinement_dts": [0.01, 0.005, 0.0025, 0.00125],
+    "lam": [2.5, 2.5, 2.5],
+    "kappa_sw": [0.35, 0.35, 0.35],
+    "eta_exp": [2.0, 2.0, 2.0],
+    "delta_sat": 0.08,
+    "gamma_ad": [1.0, 1.0, 1.0],
+    "mu_sigma": [0.15, 0.15, 0.15],
+    "sigma_u": 0.60,
+    "delta_u": 0.15,
+    "beta_aux": 1.0,
+    "theta_dyn": 0.5,
+    "eta_init": 0.5
+  },
+  "nonzeno_scaling_alpha": [0.75, 0.85, 0.95],
+  "nonzeno_scaling_delta_u": [0.05, 0.10, 0.20, 0.40, 0.80],
+  "leakage_tradeoff_mu": [0.01, 0.03, 0.08, 0.15, 0.35, 0.80, 2.00]
+}

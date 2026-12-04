@@ -1,0 +1,2947 @@
+{
+  "experiment_id": "EXP-P2-02",
+  "runtime_seconds": 386.35,
+  "config": {
+    "experiment_id": "EXP-P2-02",
+    "description": "Phase 2 comprehensive numerical dynamics, multi-diagnostic chaos classification, multistability, transient chaos, and PECE/GL/short-memory reliability audit",
+    "seed": 20260402,
+    "canonical_params": {
+      "a": 3.0,
+      "b": 0.1,
+      "c": 1.0,
+      "alpha": 0.85
+    },
+    "scan_1d_a": {
+      "b": 0.1,
+      "c": 1.0,
+      "alpha": 0.85,
+      "dt": 0.02,
+      "t_transient": 80.0,
+      "t_eval": 120.0,
+      "qr_interval_steps": 25,
+      "x0": [
+        0.5,
+        2.0,
+        -0.5
+      ]
+    },
+    "scan_1d_alpha": {
+      "a": 3.0,
+      "b": 0.1,
+      "c": 1.0,
+      "alpha_min": 0.68,
+      "alpha_max": 1.0,
+      "n_points": 45,
+      "dt": 0.02,
+      "t_transient": 80.0,
+      "t_eval": 140.0,
+      "qr_interval_steps": 25,
+      "x0": [
+        0.5,
+        2.0,
+        -0.5
+      ]
+    },
+    "phase_diagram_2d": {
+      "b": 0.1,
+      "c": 1.0,
+      "a_grid_count": 25,
+      "alpha_grid_count": 17,
+      "a_min": 0.2,
+      "a_max": 9.4,
+      "alpha_min": 0.72,
+      "alpha_max": 1.0,
+      "dt": 0.025,
+      "t_transient": 70.0,
+      "t_eval": 90.0,
+      "qr_interval_steps": 20,
+      "x0": [
+        0.5,
+        2.0,
+        -0.5
+      ]
+    },
+    "reliability_audit": {
+      "dt_levels": [
+        0.04,
+        0.02,
+        0.01,
+        0.005
+      ],
+      "horizon_levels": [
+        80.0,
+        200.0,
+        450.0
+      ],
+      "short_memory_windows_sec": [
+        1.0,
+        3.0,
+        8.0,
+        20.0,
+        null
+      ]
+    }
+  },
+  "scan_1d_a": [
+    {
+      "a": 0.0,
+      "bounded": true,
+      "sys_alpha_c": 0.85788,
+      "Epm_alpha_c": 0.85788,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.14012,
+        -0.00793,
+        -0.04829
+      ],
+      "lle": 0.14012,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.968,
+      "k01_stride": 33,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.88065
+    },
+    {
+      "a": 0.16,
+      "bounded": true,
+      "sys_alpha_c": 0.85723,
+      "Epm_alpha_c": 0.85723,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.16834,
+        -0.00959,
+        -0.04705
+      ],
+      "lle": 0.16834,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9856,
+      "k01_stride": 34,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.72195
+    },
+    {
+      "a": 0.32,
+      "bounded": true,
+      "sys_alpha_c": 0.85657,
+      "Epm_alpha_c": 0.85657,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.00887,
+        -0.01921,
+        -0.04658
+      ],
+      "lle": -0.00887,
+      "kaplan_yorke_dim": 0.0,
+      "k01": 0.0503,
+      "k01_stride": 25,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.60802
+    },
+    {
+      "a": 0.48,
+      "bounded": true,
+      "sys_alpha_c": 0.8559,
+      "Epm_alpha_c": 0.8559,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.00708,
+        -0.01723,
+        -0.04692
+      ],
+      "lle": -0.00708,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.0106,
+      "k01_stride": 25,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.4543
+    },
+    {
+      "a": 0.64,
+      "bounded": true,
+      "sys_alpha_c": 0.85522,
+      "Epm_alpha_c": 0.85522,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.01016,
+        -0.01179,
+        -0.04665
+      ],
+      "lle": -0.01016,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.0329,
+      "k01_stride": 25,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.4044
+    },
+    {
+      "a": 0.8,
+      "bounded": true,
+      "sys_alpha_c": 0.85453,
+      "Epm_alpha_c": 0.85453,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.00864,
+        -0.01215,
+        -0.04575
+      ],
+      "lle": -0.00864,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.0211,
+      "k01_stride": 25,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.3846
+    },
+    {
+      "a": 0.96,
+      "bounded": true,
+      "sys_alpha_c": 0.85383,
+      "Epm_alpha_c": 0.85383,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.00609,
+        -0.0185,
+        -0.04439
+      ],
+      "lle": -0.00609,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.0026,
+      "k01_stride": 25,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.40222
+    },
+    {
+      "a": 1.12,
+      "bounded": true,
+      "sys_alpha_c": 0.85311,
+      "Epm_alpha_c": 0.85311,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.00713,
+        -0.01358,
+        -0.047
+      ],
+      "lle": 0.00713,
+      "kaplan_yorke_dim": 1.5251,
+      "k01": 0.0265,
+      "k01_stride": 26,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.47017
+    },
+    {
+      "a": 1.28,
+      "bounded": true,
+      "sys_alpha_c": 0.85238,
+      "Epm_alpha_c": 0.85238,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02287,
+        -0.00176,
+        -0.0453
+      ],
+      "lle": 0.02287,
+      "kaplan_yorke_dim": 2.4662,
+      "k01": 0.127,
+      "k01_stride": 27,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.78635
+    },
+    {
+      "a": 1.44,
+      "bounded": true,
+      "sys_alpha_c": 0.85164,
+      "Epm_alpha_c": 0.85164,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.15217,
+        0.00129,
+        -0.04732
+      ],
+      "lle": 0.15217,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9872,
+      "k01_stride": 47,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.20086
+    },
+    {
+      "a": 1.6,
+      "bounded": true,
+      "sys_alpha_c": 0.85088,
+      "Epm_alpha_c": 0.85088,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.14069,
+        0.00159,
+        -0.05045
+      ],
+      "lle": 0.14069,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9889,
+      "k01_stride": 39,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.47296
+    },
+    {
+      "a": 1.76,
+      "bounded": true,
+      "sys_alpha_c": 0.85011,
+      "Epm_alpha_c": 0.85011,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.11718,
+        -0.00785,
+        -0.04907
+      ],
+      "lle": 0.11718,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9905,
+      "k01_stride": 44,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.41305
+    },
+    {
+      "a": 1.92,
+      "bounded": true,
+      "sys_alpha_c": 0.84933,
+      "Epm_alpha_c": 0.84933,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.15457,
+        0.00439,
+        -0.04717
+      ],
+      "lle": 0.15457,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9955,
+      "k01_stride": 44,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.72966
+    },
+    {
+      "a": 2.08,
+      "bounded": true,
+      "sys_alpha_c": 0.84853,
+      "Epm_alpha_c": 0.84853,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.13789,
+        -0.00614,
+        -0.04895
+      ],
+      "lle": 0.13789,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9847,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.23297
+    },
+    {
+      "a": 2.24,
+      "bounded": true,
+      "sys_alpha_c": 0.84771,
+      "Epm_alpha_c": 0.84771,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.14108,
+        -0.00248,
+        -0.04791
+      ],
+      "lle": 0.14108,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9302,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.16891
+    },
+    {
+      "a": 2.4,
+      "bounded": true,
+      "sys_alpha_c": 0.84688,
+      "Epm_alpha_c": 0.84688,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.12649,
+        -0.00034,
+        -0.04747
+      ],
+      "lle": 0.12649,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9859,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.03984
+    },
+    {
+      "a": 2.544,
+      "bounded": true,
+      "sys_alpha_c": 0.84611,
+      "Epm_alpha_c": 0.84611,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.12033,
+        -0.02384,
+        -0.0425
+      ],
+      "lle": 0.12033,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9873,
+      "k01_stride": 47,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.28286
+    },
+    {
+      "a": 2.688,
+      "bounded": true,
+      "sys_alpha_c": 0.84534,
+      "Epm_alpha_c": 0.84534,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.12592,
+        -0.00016,
+        -0.04784
+      ],
+      "lle": 0.12592,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9826,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.04643
+    },
+    {
+      "a": 2.832,
+      "bounded": true,
+      "sys_alpha_c": 0.84454,
+      "Epm_alpha_c": 0.84454,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10503,
+        0.00111,
+        -0.04787
+      ],
+      "lle": 0.10503,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9732,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.82284
+    },
+    {
+      "a": 2.976,
+      "bounded": true,
+      "sys_alpha_c": 0.84373,
+      "Epm_alpha_c": 0.84373,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10539,
+        0.00309,
+        -0.04868
+      ],
+      "lle": 0.10539,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9778,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.87592
+    },
+    {
+      "a": 3.12,
+      "bounded": true,
+      "sys_alpha_c": 0.84291,
+      "Epm_alpha_c": 0.84291,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.08431,
+        -0.01047,
+        -0.0403
+      ],
+      "lle": 0.08431,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9684,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.61128
+    },
+    {
+      "a": 3.264,
+      "bounded": true,
+      "sys_alpha_c": 0.84207,
+      "Epm_alpha_c": 0.84207,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10084,
+        -0.00684,
+        -0.04683
+      ],
+      "lle": 0.10084,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9446,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.89087
+    },
+    {
+      "a": 3.408,
+      "bounded": true,
+      "sys_alpha_c": 0.84121,
+      "Epm_alpha_c": 0.84121,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10854,
+        -0.0006,
+        -0.04627
+      ],
+      "lle": 0.10854,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9413,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.91192
+    },
+    {
+      "a": 3.552,
+      "bounded": true,
+      "sys_alpha_c": 0.84033,
+      "Epm_alpha_c": 0.84033,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.11651,
+        -0.00751,
+        -0.0485
+      ],
+      "lle": 0.11651,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9751,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.62766
+    },
+    {
+      "a": 3.696,
+      "bounded": true,
+      "sys_alpha_c": 0.83943,
+      "Epm_alpha_c": 0.83943,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10158,
+        0.01135,
+        -0.05247
+      ],
+      "lle": 0.10158,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9646,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.79847
+    },
+    {
+      "a": 3.84,
+      "bounded": true,
+      "sys_alpha_c": 0.83851,
+      "Epm_alpha_c": 0.83851,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.08357,
+        -0.00234,
+        -0.04664
+      ],
+      "lle": 0.08357,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9646,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.77786
+    },
+    {
+      "a": 3.984,
+      "bounded": true,
+      "sys_alpha_c": 0.83758,
+      "Epm_alpha_c": 0.83758,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10024,
+        -0.00177,
+        -0.04558
+      ],
+      "lle": 0.10024,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9585,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.51727
+    },
+    {
+      "a": 4.128,
+      "bounded": true,
+      "sys_alpha_c": 0.83662,
+      "Epm_alpha_c": 0.83662,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.07032,
+        0.00347,
+        -0.04626
+      ],
+      "lle": 0.07032,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.7823,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.47194
+    },
+    {
+      "a": 4.272,
+      "bounded": true,
+      "sys_alpha_c": 0.83564,
+      "Epm_alpha_c": 0.83564,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.10757,
+        0.00248,
+        -0.04965
+      ],
+      "lle": 0.10757,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9656,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.43742
+    },
+    {
+      "a": 4.416,
+      "bounded": true,
+      "sys_alpha_c": 0.83463,
+      "Epm_alpha_c": 0.83463,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.05962,
+        -0.01409,
+        -0.04362
+      ],
+      "lle": 0.05962,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8564,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.22888
+    },
+    {
+      "a": 4.56,
+      "bounded": true,
+      "sys_alpha_c": 0.8336,
+      "Epm_alpha_c": 0.8336,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.05729,
+        0.00703,
+        -0.04734
+      ],
+      "lle": 0.05729,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8411,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.09096
+    },
+    {
+      "a": 4.704,
+      "bounded": true,
+      "sys_alpha_c": 0.83254,
+      "Epm_alpha_c": 0.83254,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.08436,
+        -0.00366,
+        -0.04856
+      ],
+      "lle": 0.08436,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9381,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.08636
+    },
+    {
+      "a": 4.848,
+      "bounded": true,
+      "sys_alpha_c": 0.83146,
+      "Epm_alpha_c": 0.83146,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.05984,
+        -0.00247,
+        -0.05169
+      ],
+      "lle": 0.05984,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.7637,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.04002
+    },
+    {
+      "a": 4.992,
+      "bounded": true,
+      "sys_alpha_c": 0.83034,
+      "Epm_alpha_c": 0.83034,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.07679,
+        -0.00701,
+        -0.04654
+      ],
+      "lle": 0.07679,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9222,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.04527
+    },
+    {
+      "a": 5.136,
+      "bounded": true,
+      "sys_alpha_c": 0.8292,
+      "Epm_alpha_c": 0.8292,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.07265,
+        0.00758,
+        -0.04582
+      ],
+      "lle": 0.07265,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8559,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.18004
+    },
+    {
+      "a": 5.28,
+      "bounded": true,
+      "sys_alpha_c": 0.82802,
+      "Epm_alpha_c": 0.82802,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.05544,
+        -0.00655,
+        -0.04904
+      ],
+      "lle": 0.05544,
+      "kaplan_yorke_dim": 2.997,
+      "k01": 0.7282,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 2.68278
+    },
+    {
+      "a": 5.424,
+      "bounded": true,
+      "sys_alpha_c": 0.82681,
+      "Epm_alpha_c": 0.82681,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.06024,
+        -0.02332,
+        -0.03931
+      ],
+      "lle": 0.06024,
+      "kaplan_yorke_dim": 2.9392,
+      "k01": 0.8253,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 2.81056
+    },
+    {
+      "a": 5.568,
+      "bounded": true,
+      "sys_alpha_c": 0.82556,
+      "Epm_alpha_c": 0.82556,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.01481,
+        0.00144,
+        -0.04731
+      ],
+      "lle": 0.01481,
+      "kaplan_yorke_dim": 2.3436,
+      "k01": 0.5985,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 2.31122
+    },
+    {
+      "a": 5.712,
+      "bounded": true,
+      "sys_alpha_c": 0.82428,
+      "Epm_alpha_c": 0.82428,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.05085,
+        -0.00743,
+        -0.0496
+      ],
+      "lle": 0.05085,
+      "kaplan_yorke_dim": 2.8754,
+      "k01": 0.7478,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 2.62762
+    },
+    {
+      "a": 5.856,
+      "bounded": true,
+      "sys_alpha_c": 0.82295,
+      "Epm_alpha_c": 0.82295,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02549,
+        0.01366,
+        -0.04891
+      ],
+      "lle": 0.02549,
+      "kaplan_yorke_dim": 2.8004,
+      "k01": 0.7677,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 2.70367
+    },
+    {
+      "a": 6.0,
+      "bounded": true,
+      "sys_alpha_c": 0.82158,
+      "Epm_alpha_c": 0.82158,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02973,
+        -0.00427,
+        -0.0452
+      ],
+      "lle": 0.02973,
+      "kaplan_yorke_dim": 2.5633,
+      "k01": 0.6205,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 2.41854
+    },
+    {
+      "a": 6.1846,
+      "bounded": true,
+      "sys_alpha_c": 0.81975,
+      "Epm_alpha_c": 0.81975,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.07078,
+        -0.01091,
+        -0.04746
+      ],
+      "lle": 0.07078,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8162,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 2.48272
+    },
+    {
+      "a": 6.3692,
+      "bounded": true,
+      "sys_alpha_c": 0.81783,
+      "Epm_alpha_c": 0.81783,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.07199,
+        -0.02002,
+        -0.04899
+      ],
+      "lle": 0.07199,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.7305,
+      "k01_stride": 50,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 2.50343
+    },
+    {
+      "a": 6.5538,
+      "bounded": true,
+      "sys_alpha_c": 0.81582,
+      "Epm_alpha_c": 0.81582,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.03989,
+        -0.00217,
+        -0.04729
+      ],
+      "lle": 0.03989,
+      "kaplan_yorke_dim": 2.7979,
+      "k01": 0.5478,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.96131
+    },
+    {
+      "a": 6.7385,
+      "bounded": true,
+      "sys_alpha_c": 0.81371,
+      "Epm_alpha_c": 0.81371,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.01951,
+        -0.01282,
+        -0.0545
+      ],
+      "lle": 0.01951,
+      "kaplan_yorke_dim": 2.1229,
+      "k01": 0.4155,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.80381
+    },
+    {
+      "a": 6.9231,
+      "bounded": true,
+      "sys_alpha_c": 0.81147,
+      "Epm_alpha_c": 0.81147,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.03917,
+        -0.00914,
+        -0.04662
+      ],
+      "lle": 0.03917,
+      "kaplan_yorke_dim": 2.6442,
+      "k01": 0.3075,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.69175
+    },
+    {
+      "a": 7.1077,
+      "bounded": true,
+      "sys_alpha_c": 0.80911,
+      "Epm_alpha_c": 0.80911,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02108,
+        -0.00702,
+        -0.04666
+      ],
+      "lle": 0.02108,
+      "kaplan_yorke_dim": 2.3013,
+      "k01": 0.2172,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.6061
+    },
+    {
+      "a": 7.2923,
+      "bounded": true,
+      "sys_alpha_c": 0.8066,
+      "Epm_alpha_c": 0.8066,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02825,
+        -0.00435,
+        -0.05638
+      ],
+      "lle": 0.02825,
+      "kaplan_yorke_dim": 2.4239,
+      "k01": 0.2854,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.56258
+    },
+    {
+      "a": 7.4769,
+      "bounded": true,
+      "sys_alpha_c": 0.80392,
+      "Epm_alpha_c": 0.80392,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.06722,
+        -0.0041,
+        -0.0469
+      ],
+      "lle": 0.06722,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.4475,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.7652
+    },
+    {
+      "a": 7.6615,
+      "bounded": true,
+      "sys_alpha_c": 0.80105,
+      "Epm_alpha_c": 0.80105,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.04853,
+        -0.01712,
+        -0.05469
+      ],
+      "lle": 0.04853,
+      "kaplan_yorke_dim": 2.5744,
+      "k01": 0.1109,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.49708
+    },
+    {
+      "a": 7.8462,
+      "bounded": true,
+      "sys_alpha_c": 0.79795,
+      "Epm_alpha_c": 0.79795,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.05136,
+        0.00731,
+        -0.0509
+      ],
+      "lle": 0.05136,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.1068,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.45714
+    },
+    {
+      "a": 8.0308,
+      "bounded": true,
+      "sys_alpha_c": 0.79459,
+      "Epm_alpha_c": 0.79459,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.03901,
+        -0.00892,
+        -0.04716
+      ],
+      "lle": 0.03901,
+      "kaplan_yorke_dim": 2.6382,
+      "k01": -0.0539,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 1.06613
+    },
+    {
+      "a": 8.2154,
+      "bounded": true,
+      "sys_alpha_c": 0.79092,
+      "Epm_alpha_c": 0.79092,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02855,
+        -0.01387,
+        -0.04064
+      ],
+      "lle": 0.02855,
+      "kaplan_yorke_dim": 2.3612,
+      "k01": -0.0786,
+      "k01_stride": 50,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.9074
+    },
+    {
+      "a": 8.4,
+      "bounded": true,
+      "sys_alpha_c": 0.78692,
+      "Epm_alpha_c": 0.78692,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.01459,
+        -0.00634,
+        -0.04686
+      ],
+      "lle": 0.01459,
+      "kaplan_yorke_dim": 2.1761,
+      "k01": -0.0658,
+      "k01_stride": 12,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.75144
+    },
+    {
+      "a": 8.4464,
+      "bounded": true,
+      "sys_alpha_c": 0.78586,
+      "Epm_alpha_c": 0.78586,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.03433,
+        -0.01192,
+        -0.0443
+      ],
+      "lle": 0.03433,
+      "kaplan_yorke_dim": 2.506,
+      "k01": 0.0164,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.69875
+    },
+    {
+      "a": 8.4929,
+      "bounded": true,
+      "sys_alpha_c": 0.78478,
+      "Epm_alpha_c": 0.78478,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.04373,
+        -0.01384,
+        -0.04649
+      ],
+      "lle": 0.04373,
+      "kaplan_yorke_dim": 2.643,
+      "k01": -0.0023,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.66082
+    },
+    {
+      "a": 8.5393,
+      "bounded": true,
+      "sys_alpha_c": 0.78369,
+      "Epm_alpha_c": 0.78369,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.0443,
+        -0.01719,
+        -0.04997
+      ],
+      "lle": 0.0443,
+      "kaplan_yorke_dim": 2.5426,
+      "k01": -0.0401,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.6153
+    },
+    {
+      "a": 8.5857,
+      "bounded": true,
+      "sys_alpha_c": 0.78259,
+      "Epm_alpha_c": 0.78259,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.03897,
+        -0.0166,
+        -0.05285
+      ],
+      "lle": 0.03897,
+      "kaplan_yorke_dim": 2.4232,
+      "k01": -0.0217,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.55533
+    },
+    {
+      "a": 8.6321,
+      "bounded": true,
+      "sys_alpha_c": 0.7815,
+      "Epm_alpha_c": 0.7815,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.00994,
+        -0.01631,
+        -0.03377
+      ],
+      "lle": 0.00994,
+      "kaplan_yorke_dim": 1.6095,
+      "k01": 0.0034,
+      "k01_stride": 12,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.50128
+    },
+    {
+      "a": 8.6786,
+      "bounded": true,
+      "sys_alpha_c": 0.78043,
+      "Epm_alpha_c": 0.78043,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.02325,
+        -0.01954,
+        -0.04709
+      ],
+      "lle": 0.02325,
+      "kaplan_yorke_dim": 2.0786,
+      "k01": 0.0026,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.4292
+    },
+    {
+      "a": 8.725,
+      "bounded": true,
+      "sys_alpha_c": 0.77943,
+      "Epm_alpha_c": 0.77943,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.01855,
+        -0.02136,
+        -0.05298
+      ],
+      "lle": 0.01855,
+      "kaplan_yorke_dim": 1.8684,
+      "k01": -0.0237,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.35908
+    },
+    {
+      "a": 8.7714,
+      "bounded": true,
+      "sys_alpha_c": 0.77856,
+      "Epm_alpha_c": 0.77856,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        0.0232,
+        -0.02586,
+        -0.05218
+      ],
+      "lle": 0.0232,
+      "kaplan_yorke_dim": 1.8973,
+      "k01": -0.1771,
+      "k01_stride": 12,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 0.14947
+    },
+    {
+      "a": 8.8179,
+      "bounded": true,
+      "sys_alpha_c": 0.77797,
+      "Epm_alpha_c": 0.77797,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.00037,
+        -0.02739,
+        -0.05162
+      ],
+      "lle": -0.00037,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.2072,
+      "k01_stride": 12,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.00399
+    },
+    {
+      "a": 8.8643,
+      "bounded": true,
+      "sys_alpha_c": 0.77799,
+      "Epm_alpha_c": 0.77799,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.0189,
+        -0.02739,
+        -0.05179
+      ],
+      "lle": -0.0189,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1294,
+      "k01_stride": 12,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00021
+    },
+    {
+      "a": 8.9107,
+      "bounded": true,
+      "sys_alpha_c": 0.77953,
+      "Epm_alpha_c": 0.77953,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.02547,
+        -0.02739,
+        -0.05183
+      ],
+      "lle": -0.02547,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1647,
+      "k01_stride": 29,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 2e-05
+    },
+    {
+      "a": 8.9571,
+      "bounded": true,
+      "sys_alpha_c": 0.78652,
+      "Epm_alpha_c": 0.78652,
+      "E0_alpha_c": 0.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.02916,
+        -0.05185
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1105,
+      "k01_stride": 12,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 6e-05
+    },
+    {
+      "a": 9.0036,
+      "bounded": true,
+      "sys_alpha_c": 1.0,
+      "Epm_alpha_c": null,
+      "E0_alpha_c": 1.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.03171,
+        -0.05186
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1097,
+      "k01_stride": 12,
+      "regime_code": 0,
+      "regime_label": "Equilibrium_E0",
+      "amp_x": 7e-05
+    },
+    {
+      "a": 9.05,
+      "bounded": true,
+      "sys_alpha_c": 1.0,
+      "Epm_alpha_c": null,
+      "E0_alpha_c": 1.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.03366,
+        -0.05187
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1102,
+      "k01_stride": 12,
+      "regime_code": 0,
+      "regime_label": "Equilibrium_E0",
+      "amp_x": 8e-05
+    },
+    {
+      "a": 9.1625,
+      "bounded": true,
+      "sys_alpha_c": 1.0,
+      "Epm_alpha_c": null,
+      "E0_alpha_c": 1.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.03707,
+        -0.05188
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1124,
+      "k01_stride": 12,
+      "regime_code": 0,
+      "regime_label": "Equilibrium_E0",
+      "amp_x": 8e-05
+    },
+    {
+      "a": 9.275,
+      "bounded": true,
+      "sys_alpha_c": 1.0,
+      "Epm_alpha_c": null,
+      "E0_alpha_c": 1.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.03948,
+        -0.05189
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1145,
+      "k01_stride": 12,
+      "regime_code": 0,
+      "regime_label": "Equilibrium_E0",
+      "amp_x": 7e-05
+    },
+    {
+      "a": 9.3875,
+      "bounded": true,
+      "sys_alpha_c": 1.0,
+      "Epm_alpha_c": null,
+      "E0_alpha_c": 1.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.04134,
+        -0.0519
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1162,
+      "k01_stride": 12,
+      "regime_code": 0,
+      "regime_label": "Equilibrium_E0",
+      "amp_x": 6e-05
+    },
+    {
+      "a": 9.5,
+      "bounded": true,
+      "sys_alpha_c": 1.0,
+      "Epm_alpha_c": null,
+      "E0_alpha_c": 1.0,
+      "lyapunov_exponents": [
+        -0.02739,
+        -0.04286,
+        -0.0519
+      ],
+      "lle": -0.02739,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1176,
+      "k01_stride": 12,
+      "regime_code": 0,
+      "regime_label": "Equilibrium_E0",
+      "amp_x": 6e-05
+    }
+  ],
+  "scan_1d_alpha": [
+    {
+      "alpha": 0.68,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.02939,
+        -0.03181,
+        -0.03374
+      ],
+      "lle": -0.02939,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1175,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.01215,
+      "amp_x_distant_ic": 0.00434
+    },
+    {
+      "alpha": 0.6943,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03025,
+        -0.03267,
+        -0.03458
+      ],
+      "lle": -0.03025,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1176,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.01101,
+      "amp_x_distant_ic": 0.00398
+    },
+    {
+      "alpha": 0.7086,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03113,
+        -0.03355,
+        -0.03544
+      ],
+      "lle": -0.03113,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1178,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00996,
+      "amp_x_distant_ic": 0.00363
+    },
+    {
+      "alpha": 0.7229,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03202,
+        -0.03444,
+        -0.03633
+      ],
+      "lle": -0.03202,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.118,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00897,
+      "amp_x_distant_ic": 0.00329
+    },
+    {
+      "alpha": 0.7371,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03293,
+        -0.03535,
+        -0.03722
+      ],
+      "lle": -0.03293,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1181,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00807,
+      "amp_x_distant_ic": 0.00297
+    },
+    {
+      "alpha": 0.7514,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03387,
+        -0.03628,
+        -0.03815
+      ],
+      "lle": -0.03387,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1183,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00723,
+      "amp_x_distant_ic": 0.00266
+    },
+    {
+      "alpha": 0.7657,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03483,
+        -0.03724,
+        -0.03911
+      ],
+      "lle": -0.03483,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1185,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00645,
+      "amp_x_distant_ic": 0.00238
+    },
+    {
+      "alpha": 0.78,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03581,
+        -0.03823,
+        -0.04009
+      ],
+      "lle": -0.03581,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1187,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00573,
+      "amp_x_distant_ic": 0.00211
+    },
+    {
+      "alpha": 0.7857,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03622,
+        -0.03864,
+        -0.04049
+      ],
+      "lle": -0.03622,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1187,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00546,
+      "amp_x_distant_ic": 0.00201
+    },
+    {
+      "alpha": 0.7914,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03662,
+        -0.03904,
+        -0.04089
+      ],
+      "lle": -0.03662,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1188,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00521,
+      "amp_x_distant_ic": 0.00191
+    },
+    {
+      "alpha": 0.7971,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03704,
+        -0.03946,
+        -0.0413
+      ],
+      "lle": -0.03704,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1188,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00499,
+      "amp_x_distant_ic": 0.00181
+    },
+    {
+      "alpha": 0.8029,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03746,
+        -0.03988,
+        -0.04173
+      ],
+      "lle": -0.03746,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1186,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00486,
+      "amp_x_distant_ic": 0.00172
+    },
+    {
+      "alpha": 0.8086,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03788,
+        -0.04031,
+        -0.04215
+      ],
+      "lle": -0.03788,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1546,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00499,
+      "amp_x_distant_ic": 0.00163
+    },
+    {
+      "alpha": 0.8143,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03827,
+        -0.04072,
+        -0.04256
+      ],
+      "lle": -0.03827,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1175,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.00592,
+      "amp_x_distant_ic": 0.00155
+    },
+    {
+      "alpha": 0.82,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03844,
+        -0.0411,
+        -0.04291
+      ],
+      "lle": -0.03844,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.2174,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.01015,
+      "amp_x_distant_ic": 0.00148
+    },
+    {
+      "alpha": 0.8257,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.03699,
+        -0.04077,
+        -0.04172
+      ],
+      "lle": -0.03699,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.197,
+      "regime_code": 1,
+      "regime_label": "Equilibrium_Epm",
+      "amp_x": 0.03173,
+      "amp_x_distant_ic": 0.00145
+    },
+    {
+      "alpha": 0.8314,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.02809,
+        -0.0289,
+        -0.03871
+      ],
+      "lle": -0.02809,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.1385,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.10236,
+      "amp_x_distant_ic": 0.0016
+    },
+    {
+      "alpha": 0.8371,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        -0.0077,
+        -0.02438,
+        -0.03709
+      ],
+      "lle": -0.0077,
+      "kaplan_yorke_dim": 0.0,
+      "k01": -0.0401,
+      "regime_code": 2,
+      "regime_label": "Periodic_or_QuasiPeriodic",
+      "amp_x": 0.40167,
+      "amp_x_distant_ic": 0.00307
+    },
+    {
+      "alpha": 0.8429,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": true,
+      "lyapunov_exponents": [
+        0.12784,
+        -0.00071,
+        -0.04144
+      ],
+      "lle": 0.12784,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9934,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.95152,
+      "amp_x_distant_ic": 0.01301
+    },
+    {
+      "alpha": 0.8486,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.09832,
+        0.00056,
+        -0.04233
+      ],
+      "lle": 0.09832,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9822,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.7616,
+      "amp_x_distant_ic": 0.08066
+    },
+    {
+      "alpha": 0.8543,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.15442,
+        -0.00228,
+        -0.04191
+      ],
+      "lle": 0.15442,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9863,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.32495,
+      "amp_x_distant_ic": 3.70753
+    },
+    {
+      "alpha": 0.86,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.06337,
+        0.00486,
+        -0.04175
+      ],
+      "lle": 0.06337,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.7378,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.78214,
+      "amp_x_distant_ic": 3.79325
+    },
+    {
+      "alpha": 0.8657,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.08073,
+        -0.0004,
+        -0.04213
+      ],
+      "lle": 0.08073,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8607,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.07671,
+      "amp_x_distant_ic": 3.72269
+    },
+    {
+      "alpha": 0.8714,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.04803,
+        -0.00835,
+        -0.04225
+      ],
+      "lle": 0.04803,
+      "kaplan_yorke_dim": 2.9393,
+      "k01": 0.747,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.77912,
+      "amp_x_distant_ic": 4.10088
+    },
+    {
+      "alpha": 0.8771,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.02911,
+        -0.02661,
+        -0.03906
+      ],
+      "lle": 0.02911,
+      "kaplan_yorke_dim": 2.0641,
+      "k01": 0.6537,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.17357,
+      "amp_x_distant_ic": 4.06508
+    },
+    {
+      "alpha": 0.8829,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.05587,
+        -0.02692,
+        -0.04293
+      ],
+      "lle": 0.05587,
+      "kaplan_yorke_dim": 2.6741,
+      "k01": 0.8791,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.80306,
+      "amp_x_distant_ic": 3.78747
+    },
+    {
+      "alpha": 0.8886,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.07205,
+        -0.003,
+        -0.04873
+      ],
+      "lle": 0.07205,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9282,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.99371,
+      "amp_x_distant_ic": 3.93743
+    },
+    {
+      "alpha": 0.8943,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.09533,
+        0.00425,
+        -0.04636
+      ],
+      "lle": 0.09533,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9717,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.89291,
+      "amp_x_distant_ic": 3.60693
+    },
+    {
+      "alpha": 0.9,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.09654,
+        -0.00538,
+        -0.04572
+      ],
+      "lle": 0.09654,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9475,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.23449,
+      "amp_x_distant_ic": 4.03624
+    },
+    {
+      "alpha": 0.91,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.01165,
+        0.00422,
+        -0.04542
+      ],
+      "lle": 0.01165,
+      "kaplan_yorke_dim": 2.3492,
+      "k01": 0.8849,
+      "regime_code": 4,
+      "regime_label": "Transitional_or_WeakChaos",
+      "amp_x": 3.5961,
+      "amp_x_distant_ic": 4.05543
+    },
+    {
+      "alpha": 0.92,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.06622,
+        -0.00387,
+        -0.05084
+      ],
+      "lle": 0.06622,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9471,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.01965,
+      "amp_x_distant_ic": 3.90164
+    },
+    {
+      "alpha": 0.93,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.05525,
+        -0.00189,
+        -0.04861
+      ],
+      "lle": 0.05525,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.898,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.88234,
+      "amp_x_distant_ic": 4.06892
+    },
+    {
+      "alpha": 0.94,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.07119,
+        -0.01405,
+        -0.04931
+      ],
+      "lle": 0.07119,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8968,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.10222,
+      "amp_x_distant_ic": 4.11824
+    },
+    {
+      "alpha": 0.95,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.05514,
+        0.01065,
+        -0.05759
+      ],
+      "lle": 0.05514,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8931,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 3.87,
+      "amp_x_distant_ic": 4.64899
+    },
+    {
+      "alpha": 0.96,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.08309,
+        -0.01462,
+        -0.05447
+      ],
+      "lle": 0.08309,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.7213,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.19116,
+      "amp_x_distant_ic": 4.44431
+    },
+    {
+      "alpha": 0.97,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.10496,
+        -0.01197,
+        -0.0599
+      ],
+      "lle": 0.10496,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9427,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.68938,
+      "amp_x_distant_ic": 4.4755
+    },
+    {
+      "alpha": 0.98,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.14476,
+        -0.02142,
+        -0.05281
+      ],
+      "lle": 0.14476,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.9753,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.16581,
+      "amp_x_distant_ic": 3.99992
+    },
+    {
+      "alpha": 0.99,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.13116,
+        -0.01691,
+        -0.08357
+      ],
+      "lle": 0.13116,
+      "kaplan_yorke_dim": 3.0,
+      "k01": 0.8482,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.27737,
+      "amp_x_distant_ic": 4.40024
+    },
+    {
+      "alpha": 1.0,
+      "bounded": true,
+      "Epm_alpha_c": 0.8436,
+      "Epm_stable": false,
+      "lyapunov_exponents": [
+        0.18001,
+        -0.00405,
+        -0.51366
+      ],
+      "lle": 0.18001,
+      "kaplan_yorke_dim": 2.3425,
+      "k01": 0.9605,
+      "regime_code": 3,
+      "regime_label": "Chaos",
+      "amp_x": 4.34234,
+      "amp_x_distant_ic": 4.42761
+    }
+  ],
+  "noncanonical_bc_verification": {
+    "R2b_b01_c12_alpha0893": [
+      {
+        "a": 0.2,
+        "sys_alpha_c": 0.89901,
+        "eq_stable": true,
+        "lle": 0.14821,
+        "k01": 0.9926,
+        "amp_x": 5.26728,
+        "regime": "Chaos"
+      },
+      {
+        "a": 1.5,
+        "sys_alpha_c": 0.89648,
+        "eq_stable": true,
+        "lle": 0.07344,
+        "k01": 0.7665,
+        "amp_x": 3.9961,
+        "regime": "Chaos"
+      },
+      {
+        "a": 3.0,
+        "sys_alpha_c": 0.89345,
+        "eq_stable": true,
+        "lle": 0.12004,
+        "k01": 0.9542,
+        "amp_x": 3.90287,
+        "regime": "Chaos"
+      },
+      {
+        "a": 5.0,
+        "sys_alpha_c": 0.8896,
+        "eq_stable": false,
+        "lle": 0.11329,
+        "k01": 0.9707,
+        "amp_x": 3.29693,
+        "regime": "Chaos"
+      },
+      {
+        "a": 6.4,
+        "sys_alpha_c": 0.88811,
+        "eq_stable": false,
+        "lle": 0.1037,
+        "k01": 0.7908,
+        "amp_x": 2.45027,
+        "regime": "Transitional_or_WeakChaos"
+      },
+      {
+        "a": 7.5,
+        "sys_alpha_c": 0.89036,
+        "eq_stable": false,
+        "lle": 0.07022,
+        "k01": 0.5,
+        "amp_x": 1.89228,
+        "regime": "Transitional_or_WeakChaos"
+      },
+      {
+        "a": 8.5,
+        "sys_alpha_c": 0.90773,
+        "eq_stable": true,
+        "lle": -0.01265,
+        "k01": -0.1695,
+        "amp_x": 0.2875,
+        "regime": "Periodic_or_QuasiPeriodic"
+      },
+      {
+        "a": 9.3,
+        "sys_alpha_c": 1.0,
+        "eq_stable": true,
+        "lle": -0.03629,
+        "k01": -0.1361,
+        "amp_x": 3e-05,
+        "regime": "Equilibrium_E0"
+      }
+    ],
+    "R4_b01_c06_alpha065": [
+      {
+        "a": 0.5,
+        "sys_alpha_c": 0.67478,
+        "eq_stable": true,
+        "lle": -0.03804,
+        "k01": -0.133,
+        "amp_x": 0.00042,
+        "regime": "Equilibrium_Epm"
+      },
+      {
+        "a": 3.0,
+        "sys_alpha_c": 0.62313,
+        "eq_stable": false,
+        "lle": 0.05712,
+        "k01": -0.1274,
+        "amp_x": 2.64617,
+        "regime": "Transitional_or_WeakChaos"
+      },
+      {
+        "a": 6.0,
+        "sys_alpha_c": 0.48126,
+        "eq_stable": false,
+        "lle": 0.0114,
+        "k01": -0.0183,
+        "amp_x": 1.51815,
+        "regime": "Periodic_or_QuasiPeriodic"
+      },
+      {
+        "a": 7.8,
+        "sys_alpha_c": 0.0,
+        "eq_stable": false,
+        "lle": -0.01491,
+        "k01": -0.1216,
+        "amp_x": 0.00168,
+        "regime": "Periodic_or_QuasiPeriodic"
+      },
+      {
+        "a": 8.5,
+        "sys_alpha_c": 0.0,
+        "eq_stable": false,
+        "lle": -0.0149,
+        "k01": -0.1321,
+        "amp_x": 0.00038,
+        "regime": "Equilibrium_E0"
+      },
+      {
+        "a": 9.0,
+        "sys_alpha_c": 0.79517,
+        "eq_stable": true,
+        "lle": -0.0149,
+        "k01": -0.1282,
+        "amp_x": 0.0006,
+        "regime": "Equilibrium_E0"
+      },
+      {
+        "a": 9.6,
+        "sys_alpha_c": 1.0,
+        "eq_stable": true,
+        "lle": -0.0149,
+        "k01": -0.1279,
+        "amp_x": 0.00065,
+        "regime": "Equilibrium_E0"
+      }
+    ]
+  },
+  "phase_diagram_2d_summary": {
+    "grid_shape": [
+      17,
+      25
+    ],
+    "regime_counts": {
+      "Equilibrium_Epm": 115,
+      "Periodic_or_QuasiPeriodic": 40,
+      "Equilibrium_E0": 32,
+      "Transitional_or_WeakChaos": 126,
+      "Chaos": 112
+    },
+    "subcritical_oscillation_points_count": 46,
+    "subcritical_examples": [
+      {
+        "a": 6.717,
+        "alpha": 0.72,
+        "sys_alpha_c": 0.814,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.03941,
+        "amp_x": 0.09017
+      },
+      {
+        "a": 7.1,
+        "alpha": 0.72,
+        "sys_alpha_c": 0.8092,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.03793,
+        "amp_x": 0.15751
+      },
+      {
+        "a": 7.483,
+        "alpha": 0.72,
+        "sys_alpha_c": 0.8038,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.01087,
+        "amp_x": 0.38194
+      },
+      {
+        "a": 7.867,
+        "alpha": 0.72,
+        "sys_alpha_c": 0.7976,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": 0.01201,
+        "amp_x": 0.30227
+      },
+      {
+        "a": 8.25,
+        "alpha": 0.72,
+        "sys_alpha_c": 0.7902,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.01428,
+        "amp_x": 0.00136
+      },
+      {
+        "a": 7.1,
+        "alpha": 0.7375,
+        "sys_alpha_c": 0.8092,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.0404,
+        "amp_x": 0.12676
+      },
+      {
+        "a": 7.483,
+        "alpha": 0.7375,
+        "sys_alpha_c": 0.8038,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.02251,
+        "amp_x": 0.39463
+      },
+      {
+        "a": 7.867,
+        "alpha": 0.7375,
+        "sys_alpha_c": 0.7976,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": 0.00495,
+        "amp_x": 0.32777
+      },
+      {
+        "a": 8.25,
+        "alpha": 0.7375,
+        "sys_alpha_c": 0.7902,
+        "regime": "Transitional_or_WeakChaos",
+        "lle": 0.01546,
+        "amp_x": 0.0276
+      },
+      {
+        "a": 7.1,
+        "alpha": 0.755,
+        "sys_alpha_c": 0.8092,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.04065,
+        "amp_x": 0.15663
+      },
+      {
+        "a": 7.483,
+        "alpha": 0.755,
+        "sys_alpha_c": 0.8038,
+        "regime": "Periodic_or_QuasiPeriodic",
+        "lle": -0.03559,
+        "amp_x": 0.30784
+      },
+      {
+        "a": 7.867,
+        "alpha": 0.755,
+        "sys_alpha_c": 0.7976,
+        "regime": "Transitional_or_WeakChaos",
+        "lle": 0.02515,
+        "amp_x": 0.35511
+      }
+    ]
+  },
+  "benchmark_attractors_and_01_stride": {
+    "stable_Epm": {
+      "label": "Stable E+ (a=0.5, alpha=0.85)",
+      "a": 0.5,
+      "alpha": 0.85,
+      "lyapunov_exponents": [
+        -0.0115,
+        -0.0149,
+        -0.03679
+      ],
+      "kaplan_yorke_dim": 0.0,
+      "n_poincare_crossings": 46,
+      "y_section_plane": 1.5,
+      "k01_stride_sensitivity": {
+        "stride_1": -0.0369,
+        "stride_4": -0.0522,
+        "stride_10": -0.0946,
+        "stride_20": -0.1022,
+        "stride_40": -0.0834
+      },
+      "k01_on_poincare_section": null,
+      "amp_x": 0.4419
+    },
+    "periodic_window": {
+      "label": "S-Asymp. Periodic (a=8.6, alpha=0.85)",
+      "a": 8.6,
+      "alpha": 0.85,
+      "lyapunov_exponents": [
+        0.02572,
+        -0.01549,
+        -0.05568
+      ],
+      "kaplan_yorke_dim": 2.1836,
+      "n_poincare_crossings": 9,
+      "poincare_x_std": 0.01068,
+      "y_section_plane": 9.6,
+      "k01_stride_sensitivity": {
+        "stride_1": -0.0097,
+        "stride_4": 0.0007,
+        "stride_10": 0.0081,
+        "stride_20": -0.0115,
+        "stride_40": -0.0411
+      },
+      "k01_on_poincare_section": null,
+      "amp_x": 0.58133
+    },
+    "chaos_a3_al085": {
+      "label": "Chaotic Attractor (a=3.0, alpha=0.85)",
+      "a": 3.0,
+      "alpha": 0.85,
+      "lyapunov_exponents": [
+        0.15897,
+        0.00371,
+        -0.03601
+      ],
+      "kaplan_yorke_dim": 3.0,
+      "n_poincare_crossings": 33,
+      "y_section_plane": 4.0,
+      "k01_stride_sensitivity": {
+        "stride_1": -0.0137,
+        "stride_4": -0.0309,
+        "stride_10": -0.0333,
+        "stride_20": 0.6077,
+        "stride_40": 0.9837
+      },
+      "k01_on_poincare_section": null,
+      "amp_x": 4.13224
+    },
+    "chaos_a3_al095": {
+      "label": "Developed Chaos (a=3.0, alpha=0.95)",
+      "a": 3.0,
+      "alpha": 0.95,
+      "lyapunov_exponents": [
+        0.05373,
+        0.009,
+        -0.05271
+      ],
+      "kaplan_yorke_dim": 3.0,
+      "n_poincare_crossings": 35,
+      "y_section_plane": 4.0,
+      "k01_stride_sensitivity": {
+        "stride_1": -0.0142,
+        "stride_4": -0.0236,
+        "stride_10": -0.0219,
+        "stride_20": 0.1019,
+        "stride_40": 0.6822
+      },
+      "k01_on_poincare_section": null,
+      "amp_x": 3.87832
+    }
+  },
+  "multistability_and_transient_chaos": {
+    "basins": {
+      "bistable_a05_al085": {
+        "a": 0.5,
+        "alpha": 0.85,
+        "t_end": 110.0,
+        "basin_counts": {
+          "LeftWing_OscChaos": 186,
+          "SlowDecay": 21,
+          "RightWing_OscChaos": 186,
+          "FixedPoint_E-": 1,
+          "FixedPoint_E+": 1,
+          "DoubleScroll_OscChaos": 46
+        }
+      },
+      "boundary_a30_al082": {
+        "a": 3.0,
+        "alpha": 0.82,
+        "t_end": 120.0,
+        "basin_counts": {
+          "FixedPoint_E-": 210,
+          "SlowDecay": 21,
+          "FixedPoint_E+": 210
+        }
+      },
+      "active_a30_al085": {
+        "a": 3.0,
+        "alpha": 0.85,
+        "t_end": 110.0,
+        "basin_counts": {
+          "DoubleScroll_OscChaos": 392,
+          "SlowDecay": 21,
+          "LeftWing_OscChaos": 14,
+          "RightWing_OscChaos": 14
+        }
+      }
+    },
+    "long_horizon_transient_audit": [
+      {
+        "name": "Sub-Matignon transient (a=0.2, c=1.0, al=0.85, ac=0.8571)",
+        "a": 0.2,
+        "c": 1.0,
+        "alpha": 0.85,
+        "amp_60_120": 1.27712,
+        "amp_180_260": 0.2238,
+        "amp_340_450": 0.0079,
+        "ratio_late_to_early": 0.0062
+      },
+      {
+        "name": "Near lower boundary (a=1.0, c=1.0, al=0.85, ac=0.8537)",
+        "a": 1.0,
+        "c": 1.0,
+        "alpha": 0.85,
+        "amp_60_120": 0.49021,
+        "amp_180_260": 0.16521,
+        "amp_340_450": 0.03317,
+        "ratio_late_to_early": 0.0677
+      },
+      {
+        "name": "Sub-Matignon R2b check (a=0.2, c=1.2, al=0.893, ac=0.8990)",
+        "a": 0.2,
+        "c": 1.2,
+        "alpha": 0.893,
+        "amp_60_120": 5.42963,
+        "amp_180_260": 5.09228,
+        "amp_340_450": 4.93869,
+        "ratio_late_to_early": 0.9096
+      },
+      {
+        "name": "Sub-Matignon check (a=3.0, c=1.0, al=0.83, ac=0.8436)",
+        "a": 3.0,
+        "c": 1.0,
+        "alpha": 0.83,
+        "amp_60_120": 0.00234,
+        "amp_180_260": 0.00027,
+        "amp_340_450": 0.00011,
+        "ratio_late_to_early": 0.0482
+      },
+      {
+        "name": "Just above Matignon (a=3.0, c=1.0, al=0.85, ac=0.8436)",
+        "a": 3.0,
+        "c": 1.0,
+        "alpha": 0.85,
+        "amp_60_120": 3.59952,
+        "amp_180_260": 3.8462,
+        "amp_340_450": 4.04302,
+        "ratio_late_to_early": 1.1232
+      },
+      {
+        "name": "Near upper re-entrance (a=8.95, c=1.0, al=0.85, ac=0.7859)",
+        "a": 8.95,
+        "c": 1.0,
+        "alpha": 0.85,
+        "amp_60_120": 0.22384,
+        "amp_180_260": 0.24036,
+        "amp_340_450": 0.24162,
+        "ratio_late_to_early": 1.0794
+      }
+    ],
+    "r2b_three_way_multistability": {
+      "params": {
+        "a": 0.2,
+        "b": 0.1,
+        "c": 1.2,
+        "alpha": 0.893,
+        "alpha_c_Epm": 0.899
+      },
+      "t600_persistence_audit": [
+        {
+          "branch": "E_plus_attractor",
+          "x0": [
+            1.0269,
+            0.9533,
+            -0.7391
+          ],
+          "amp_100_200": 0.0389,
+          "amp_450_600": 0.00012,
+          "mean_450_600": [
+            0.9469,
+            1.0333,
+            -0.7891
+          ]
+        },
+        {
+          "branch": "E_minus_attractor",
+          "x0": [
+            -1.0269,
+            0.9533,
+            0.7391
+          ],
+          "amp_100_200": 0.0389,
+          "amp_450_600": 0.00012,
+          "mean_450_600": [
+            -0.9469,
+            1.0333,
+            0.7891
+          ]
+        },
+        {
+          "branch": "Coexisting_chaotic_attractor",
+          "x0": [
+            0.5,
+            2.0,
+            -0.5
+          ],
+          "amp_100_200": 5.30169,
+          "amp_450_600": 5.19511,
+          "mean_450_600": [
+            0.1117,
+            1.2327,
+            -0.0912
+          ]
+        }
+      ],
+      "basin_counts_19x19": {
+        "FixedPoint_E-": 78,
+        "SlowDecay_Separatrix": 87,
+        "FixedPoint_E+": 78,
+        "Coexisting_Chaos": 118
+      }
+    }
+  },
+  "numerical_reliability_audit": {
+    "step_size_convergence_a3_al090": [
+      {
+        "dt": 0.04,
+        "lyapunov_exponents": [
+          0.03305,
+          0.00346,
+          -0.05257
+        ],
+        "lle": 0.03305,
+        "kaplan_yorke_dim": 2.6946,
+        "k01": 0.4988,
+        "amp_x": 3.64904
+      },
+      {
+        "dt": 0.02,
+        "lyapunov_exponents": [
+          0.06735,
+          -0.01338,
+          -0.05269
+        ],
+        "lle": 0.06735,
+        "kaplan_yorke_dim": 3.0,
+        "k01": 0.7627,
+        "amp_x": 3.87295
+      },
+      {
+        "dt": 0.01,
+        "lyapunov_exponents": [
+          0.09682,
+          0.00285,
+          -0.05112
+        ],
+        "lle": 0.09682,
+        "kaplan_yorke_dim": 3.0,
+        "k01": 0.9545,
+        "amp_x": 4.00138
+      },
+      {
+        "dt": 0.005,
+        "lyapunov_exponents": [
+          0.05635,
+          -0.01336,
+          -0.05417
+        ],
+        "lle": 0.05635,
+        "kaplan_yorke_dim": 2.7936,
+        "k01": 0.5672,
+        "amp_x": 3.66689
+      }
+    ],
+    "horizon_convergence_a3_al090": [
+      {
+        "t_eval": 80.0,
+        "lyapunov_exponents": [
+          0.07875,
+          -0.01335,
+          -0.07462
+        ],
+        "lle": 0.07875,
+        "kaplan_yorke_dim": 2.8765
+      },
+      {
+        "t_eval": 200.0,
+        "lyapunov_exponents": [
+          0.0766,
+          0.00153,
+          -0.03387
+        ],
+        "lle": 0.0766,
+        "kaplan_yorke_dim": 3.0
+      },
+      {
+        "t_eval": 450.0,
+        "lyapunov_exponents": [
+          0.06412,
+          0.00035,
+          -0.01693
+        ],
+        "lle": 0.06412,
+        "kaplan_yorke_dim": 3.0
+      }
+    ],
+    "pece_vs_full_gl_crosscheck": [
+      {
+        "case": "Stable E+ (a=0.5, al=0.85)",
+        "a": 0.5,
+        "alpha": 0.85,
+        "pece_amp_x": 0.51486,
+        "gl_amp_x": 4.85572,
+        "pece_k01": -0.0021,
+        "gl_k01": 0.9671,
+        "pece_twin_lle": -0.02912,
+        "gl_twin_lle": 0.15303,
+        "pece_regime": "Periodic_or_QuasiPeriodic",
+        "gl_regime": "Chaos",
+        "qualitative_match": false
+      },
+      {
+        "case": "Sub-Matignon (a=3.0, al=0.80)",
+        "a": 3.0,
+        "alpha": 0.8,
+        "pece_amp_x": 0.00489,
+        "gl_amp_x": 0.00564,
+        "pece_k01": -0.1379,
+        "gl_k01": -0.1349,
+        "pece_twin_lle": -0.11571,
+        "gl_twin_lle": -0.09618,
+        "pece_regime": "Equilibrium_Epm",
+        "gl_regime": "Equilibrium_Epm",
+        "qualitative_match": true
+      },
+      {
+        "case": "Chaos onset (a=3.0, al=0.85)",
+        "a": 3.0,
+        "alpha": 0.85,
+        "pece_amp_x": 3.92644,
+        "gl_amp_x": 3.77884,
+        "pece_k01": 0.9393,
+        "gl_k01": 0.9121,
+        "pece_twin_lle": 0.06403,
+        "gl_twin_lle": 0.04001,
+        "pece_regime": "Chaos",
+        "gl_regime": "Chaos",
+        "qualitative_match": true
+      },
+      {
+        "case": "Developed chaos (a=3.0, al=0.90)",
+        "a": 3.0,
+        "alpha": 0.9,
+        "pece_amp_x": 4.19785,
+        "gl_amp_x": 3.69541,
+        "pece_k01": 0.8728,
+        "gl_k01": 0.6054,
+        "pece_twin_lle": 0.09617,
+        "gl_twin_lle": -0.02249,
+        "pece_regime": "Chaos",
+        "gl_regime": "Transitional_or_WeakChaos",
+        "qualitative_match": false
+      },
+      {
+        "case": "Periodic window (a=4.5, al=0.85)",
+        "a": 4.5,
+        "alpha": 0.85,
+        "pece_amp_x": 3.18103,
+        "gl_amp_x": 3.12403,
+        "pece_k01": 0.6883,
+        "gl_k01": 0.6351,
+        "pece_twin_lle": 0.07661,
+        "gl_twin_lle": 0.03982,
+        "pece_regime": "Chaos",
+        "gl_regime": "Transitional_or_WeakChaos",
+        "qualitative_match": false
+      },
+      {
+        "case": "Stable E0 (a=9.3, al=0.85)",
+        "a": 9.3,
+        "alpha": 0.85,
+        "pece_amp_x": 7e-05,
+        "gl_amp_x": 6e-05,
+        "pece_k01": -0.1359,
+        "gl_k01": -0.1356,
+        "pece_twin_lle": -0.05386,
+        "gl_twin_lle": -0.0535,
+        "pece_regime": "Equilibrium_E0",
+        "gl_regime": "Equilibrium_E0",
+        "qualitative_match": true
+      }
+    ],
+    "short_memory_gl_truncation_audit": [
+      {
+        "regime": "Sub-Matignon stable (a=3.0, al=0.80, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.8,
+        "T_mem_sec": 1.0,
+        "memory_steps": 50,
+        "bounded": true,
+        "amp_x": 0.0256,
+        "mean_y": 3.99161,
+        "k01": -0.1749
+      },
+      {
+        "regime": "Sub-Matignon stable (a=3.0, al=0.80, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.8,
+        "T_mem_sec": 3.0,
+        "memory_steps": 150,
+        "bounded": true,
+        "amp_x": 0.13085,
+        "mean_y": 4.01404,
+        "k01": -0.1116
+      },
+      {
+        "regime": "Sub-Matignon stable (a=3.0, al=0.80, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.8,
+        "T_mem_sec": 8.0,
+        "memory_steps": 400,
+        "bounded": true,
+        "amp_x": 0.00314,
+        "mean_y": 4.00278,
+        "k01": -0.2274
+      },
+      {
+        "regime": "Sub-Matignon stable (a=3.0, al=0.80, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.8,
+        "T_mem_sec": 20.0,
+        "memory_steps": 1000,
+        "bounded": true,
+        "amp_x": 0.00194,
+        "mean_y": 4.00065,
+        "k01": -0.2057
+      },
+      {
+        "regime": "Sub-Matignon stable (a=3.0, al=0.80, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.8,
+        "T_mem_sec": "Full",
+        "memory_steps": "Full",
+        "bounded": true,
+        "amp_x": 0.00486,
+        "mean_y": 3.99978,
+        "k01": -0.1432
+      },
+      {
+        "regime": "Chaotic regime (a=3.0, al=0.88, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.88,
+        "T_mem_sec": 1.0,
+        "memory_steps": 50,
+        "bounded": true,
+        "amp_x": 2.55914,
+        "mean_y": 3.96265,
+        "k01": 0.3934
+      },
+      {
+        "regime": "Chaotic regime (a=3.0, al=0.88, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.88,
+        "T_mem_sec": 3.0,
+        "memory_steps": 150,
+        "bounded": true,
+        "amp_x": 2.79091,
+        "mean_y": 3.90117,
+        "k01": 0.4974
+      },
+      {
+        "regime": "Chaotic regime (a=3.0, al=0.88, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.88,
+        "T_mem_sec": 8.0,
+        "memory_steps": 400,
+        "bounded": true,
+        "amp_x": 3.99399,
+        "mean_y": 3.96323,
+        "k01": 0.8009
+      },
+      {
+        "regime": "Chaotic regime (a=3.0, al=0.88, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.88,
+        "T_mem_sec": 20.0,
+        "memory_steps": 1000,
+        "bounded": true,
+        "amp_x": 3.73867,
+        "mean_y": 3.94354,
+        "k01": 0.7209
+      },
+      {
+        "regime": "Chaotic regime (a=3.0, al=0.88, ac=0.8436)",
+        "a": 3.0,
+        "alpha": 0.88,
+        "T_mem_sec": "Full",
+        "memory_steps": "Full",
+        "bounded": true,
+        "amp_x": 3.10081,
+        "mean_y": 3.93401,
+        "k01": 0.6375
+      }
+    ]
+  }
+}

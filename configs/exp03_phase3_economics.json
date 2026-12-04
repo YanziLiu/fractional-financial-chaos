@@ -1,0 +1,45 @@
+{
+  "experiment_id": "EXP-P3-01",
+  "description": "Phase 3 structural economic correspondence audit: dimensional analysis, IS-PC-TR Jacobian comparison, structural perturbations, R2b financial accelerator tipping, fractional scarring recovery, GPH/DFA vs true Caputo alpha audit, and event-triggered tracking application",
+  "seed": 20260403,
+  "perturbation_audit": {
+    "a": 3.0,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.85,
+    "beta_lin_grid": [0.0, 0.1, 0.25, 0.5, 0.75, 1.0],
+    "kappa_pc_grid": [0.0, 0.05, 0.15, 0.30, 0.50, 0.80],
+    "dt": 0.02,
+    "t_transient": 80.0,
+    "t_eval": 120.0
+  },
+  "accelerator_shock_audit": {
+    "shock_amplitudes": [0.05, 0.15, 0.35, 0.65, 1.00, 1.40],
+    "dt": 0.02,
+    "t_final": 200.0
+  },
+  "scarring_recovery_audit": {
+    "a": 3.0,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha_grid": [0.65, 0.72, 0.78, 0.82, 0.90, 1.00],
+    "a_stable_ref": 9.5,
+    "dt": 0.02,
+    "t_final": 120.0
+  },
+  "gph_caputo_audit": {
+    "alpha_grid": [0.65, 0.75, 0.85, 0.92, 1.00],
+    "n_samples": 1024,
+    "dt": 0.1,
+    "n_mc_trials": 20
+  },
+  "sync_application_audit": {
+    "delta_u_grid": [0.02, 0.06, 0.12, 0.25, 0.50],
+    "a": 3.0,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.85,
+    "dt": 0.005,
+    "t_final": 15.0
+  }
+}

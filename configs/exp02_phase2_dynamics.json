@@ -1,0 +1,54 @@
+{
+  "experiment_id": "EXP-P2-02",
+  "description": "Phase 2 comprehensive numerical dynamics, multi-diagnostic chaos classification, multistability, transient chaos, and PECE/GL/short-memory reliability audit",
+  "seed": 20260402,
+  "canonical_params": {
+    "a": 3.0,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.85
+  },
+  "scan_1d_a": {
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.85,
+    "dt": 0.02,
+    "t_transient": 80.0,
+    "t_eval": 120.0,
+    "qr_interval_steps": 25,
+    "x0": [0.5, 2.0, -0.5]
+  },
+  "scan_1d_alpha": {
+    "a": 3.0,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha_min": 0.68,
+    "alpha_max": 1.0,
+    "n_points": 45,
+    "dt": 0.02,
+    "t_transient": 80.0,
+    "t_eval": 140.0,
+    "qr_interval_steps": 25,
+    "x0": [0.5, 2.0, -0.5]
+  },
+  "phase_diagram_2d": {
+    "b": 0.1,
+    "c": 1.0,
+    "a_grid_count": 25,
+    "alpha_grid_count": 17,
+    "a_min": 0.2,
+    "a_max": 9.4,
+    "alpha_min": 0.72,
+    "alpha_max": 1.0,
+    "dt": 0.025,
+    "t_transient": 70.0,
+    "t_eval": 90.0,
+    "qr_interval_steps": 20,
+    "x0": [0.5, 2.0, -0.5]
+  },
+  "reliability_audit": {
+    "dt_levels": [0.04, 0.02, 0.01, 0.005],
+    "horizon_levels": [80.0, 200.0, 450.0],
+    "short_memory_windows_sec": [1.0, 3.0, 8.0, 20.0, null]
+  }
+}

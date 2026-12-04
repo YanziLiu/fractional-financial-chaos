@@ -1,0 +1,102 @@
+{
+  "phase": "Phase 5",
+  "description": "Reproducible configuration for Phase 5 control robustness, fair 6-way ablation, matched-amplitude historical shock replays, 200-run continuous non-Zeno Monte Carlo, uniform Pareto front, and Decision-2 equilibrium E+ stabilization study.",
+  "base_seed": 20260501,
+  "canonical_chaotic_system": {
+    "a": 3.0,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.88
+  },
+  "phase1_benchmark_system": {
+    "a": 0.9,
+    "b": 0.1,
+    "c": 1.0,
+    "alpha": 0.95
+  },
+  "r2b_multistable_system": {
+    "a": 0.2,
+    "b": 0.1,
+    "c": 1.2,
+    "alpha": 0.893
+  },
+  "ablation_exp05_01": {
+    "dt": 0.005,
+    "t_final": 25.0,
+    "x0": [0.2, 1.5, -0.3],
+    "y0": [-1.0, 2.8, 0.9],
+    "lam": [2.5, 2.5, 2.5],
+    "k_gain": [2.5, 2.5, 2.5],
+    "kappa_sw": [0.35, 0.35, 0.35],
+    "eta_exp": [2.0, 2.0, 2.0],
+    "delta_sat": 0.08,
+    "gamma_ad": [2.0, 2.0, 2.0],
+    "mu_sigma": [0.15, 0.15, 0.15],
+    "rho_init": [0.10, 0.10, 0.10],
+    "sigma_u": 0.60,
+    "delta_u": 0.15,
+    "beta_aux": 1.0,
+    "theta_dyn": 0.5,
+    "eta_init": 0.5,
+    "linear_pd_gain": [6.0, 6.0, 6.0],
+    "high_dist_scale": 3.0
+  },
+  "historical_replays_exp05_02": {
+    "dt": 0.005,
+    "t_final": 25.0,
+    "matched_peak_norm": 2.0,
+    "empirical_global_scale": 0.65,
+    "windows": [
+      {
+        "id": "US_Volcker_1979_1984",
+        "economy": "US",
+        "start": "1979-01-01",
+        "end": "1984-10-01",
+        "label": "US Volcker Disinflation (1979-1984)"
+      },
+      {
+        "id": "US_GFC_2007_2011",
+        "economy": "US",
+        "start": "2007-07-01",
+        "end": "2011-10-01",
+        "label": "US Global Financial Crisis (2007-2011)"
+      },
+      {
+        "id": "US_COVID_2020_2023",
+        "economy": "US",
+        "start": "2020-01-01",
+        "end": "2023-10-01",
+        "label": "US COVID-19 & Inflation Surge (2020-2023)"
+      },
+      {
+        "id": "CN_Stimulus_2008_2012",
+        "economy": "CN",
+        "start": "2008-07-01",
+        "end": "2012-10-01",
+        "label": "CN GFC Credit Stimulus (2008-2012)"
+      },
+      {
+        "id": "CN_Slowdown_2020_2024",
+        "economy": "CN",
+        "start": "2020-01-01",
+        "end": "2024-10-01",
+        "label": "CN COVID & Property Cycle (2020-2024)"
+      }
+    ]
+  },
+  "monte_carlo_exp05_03": {
+    "n_runs": 200,
+    "dt": 0.005,
+    "t_final": 15.0,
+    "pareto_dt": 0.005,
+    "pareto_t_final": 20.0,
+    "delta_u_grid": [0.005, 0.015, 0.04, 0.08, 0.15, 0.25, 0.40, 0.60],
+    "beta_aux_grid": [0.25, 0.50, 1.00, 2.00, 4.00],
+    "mu_sigma_grid": [0.02, 0.05, 0.15, 0.40, 1.00]
+  },
+  "equilibrium_stabilization_exp05_04": {
+    "dt": 0.005,
+    "t_final": 30.0,
+    "r2b_tipping_shock": [1.20, 0.0, 0.0]
+  }
+}
